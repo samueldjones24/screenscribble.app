@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#FBFBF8"/>
+  <rect x="64" y="64" width="1072" height="502" rx="36" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <rect x="104" y="112" width="240" height="20" rx="10" fill="#111111"/>
+  <rect x="104" y="156" width="510" height="74" rx="24" fill="#111111"/>
+  <rect x="104" y="258" width="410" height="18" rx="9" fill="#D4D4D8"/>
+  <rect x="104" y="288" width="460" height="18" rx="9" fill="#D4D4D8"/>
+  <rect x="104" y="318" width="430" height="18" rx="9" fill="#D4D4D8"/>
+  <rect x="104" y="372" width="230" height="64" rx="32" fill="#111111"/>
+  <rect x="350" y="372" width="190" height="64" rx="32" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <rect x="682" y="118" width="420" height="364" rx="32" fill="#111111"/>
+  <rect x="718" y="156" width="348" height="22" rx="11" fill="#FACC15"/>
+  <rect x="718" y="206" width="280" height="16" rx="8" fill="#3F3F46"/>
+  <rect x="718" y="236" width="320" height="16" rx="8" fill="#3F3F46"/>
+  <rect x="718" y="284" width="260" height="100" rx="24" fill="#FACC15"/>
+  <rect x="718" y="410" width="140" height="18" rx="9" fill="#FACC15"/>
+  <circle cx="1060" cy="424" r="26" fill="#FACC15"/>
+  <text x="104" y="512" fill="#71717A" font-family="Geist, Arial, sans-serif" font-size="22">ScreenScribble marketing preview</text>
+</svg>
