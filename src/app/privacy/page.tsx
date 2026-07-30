@@ -119,7 +119,7 @@ export default function PrivacyPage() {
             </h2>
             <p className="mt-3 text-base leading-7">
               The ScreenScribble website may use standard hosting
-              infrastructure (such as Vercel) to deliver the website.
+              infrastructure (such as Cloudflare) to deliver the website.
             </p>
             <p className="mt-3 text-base leading-7">
               The desktop application itself does not rely on third-party cloud
@@ -143,16 +143,6 @@ export default function PrivacyPage() {
 
           <section>
             <h2 className="text-xl font-semibold tracking-tight text-zinc-950">
-              Children&apos;s Privacy
-            </h2>
-            <p className="mt-3 text-base leading-7">
-              ScreenScribble is not directed toward children under the age of
-              13.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="text-xl font-semibold tracking-tight text-zinc-950">
               Changes to This Policy
             </h2>
             <p className="mt-3 text-base leading-7">
@@ -171,8 +161,7 @@ export default function PrivacyPage() {
             </h2>
             <p className="mt-3 text-base leading-7">
               If you have any questions about this Privacy Policy, please
-              contact us through the contact information provided on
-              screenscribble.app.
+              contact us at info@screenscribble.app.
             </p>
           </section>
         </div>

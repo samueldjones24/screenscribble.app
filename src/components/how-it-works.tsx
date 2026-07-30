@@ -68,11 +68,6 @@ export function HowItWorks() {
           </Fragment>
         ))}
       </div>
-
-      <p className="mt-5 max-w-3xl text-sm leading-6 text-zinc-600">
-        Draw Mode can be toggled at any time, so you can sketch, pause and
-        continue working without losing momentum.
-      </p>
     </section>
   );
 }
